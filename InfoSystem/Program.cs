@@ -10,6 +10,7 @@ namespace InfoSystem
         [STAThread]
         static void Main(string[] args)
         {
+            // Application entry point
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
 
